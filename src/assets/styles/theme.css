@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Recursive:wght@300..1000&display=swap");
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+:root {
+  /* Typography */
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --font-label: "Recursive", serif;
+
+  /* Primary */
+  --primary: #002416;
+  --on-primary: #ffffff;
+  --primary-container: #133a2a;
+  --on-primary-container: #ffffff;
+
+  /* Secondary */
+  --secondary: #775a1a;
+  --on-secondary: #ffffff;
+  --secondary-container: #fdd589;
+  --on-secondary-container: #261900;
+
+  /* Tertiary */
+  --tertiary: #002418;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #073b2b;
+  --on-tertiary-container: #ffffff;
+
+  /* Error */
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad5;
+  --on-error-container: #410002;
+
+  /* Background */
+  --background: #fbf9f9;
+  --on-background: #1b1c1c;
+
+  /* Surfaces */
+  --surface: #fbf9f9;
+  --surface-dim: #dbdad9;
+  --surface-bright: #ffffff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f5f3f3;
+  --surface-container: #efeded;
+  --surface-container-high: #e9e8e7;
+  --surface-container-highest: #e3e2e2;
+
+  --on-surface: #1b1c1c;
+  --surface-variant: #e0e3e1;
+  --on-surface-variant: #434846;
+
+  /* Outlines */
+  --outline: #747876;
+  --outline-variant: #c4c7c5;
+
+  /* Inverse */
+  --inverse-surface: #303031;
+  --inverse-on-surface: #f2f0f0;
+  --inverse-primary: #a6d0b9;
+
+  /* Common UI */
+  --border-color: var(--outline-variant);
+  --card-background: var(--surface-container-lowest);
+  --navbar-background: var(--surface);
+  --sidebar-background: var(--surface-container-low);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Transitions */
+  --transition: all 0.25s ease;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+[data-theme="dark"] {
+  --primary: #a6d0b9;
+  --on-primary: #103727;
+  --primary-container: #133a2a;
+  --on-primary-container: #ffffff;
+
+  --secondary: #e8c177;
+  --on-secondary: #402d00;
+  --secondary-container: #5f4504;
+  --on-secondary-container: #ffffff;
+
+  --tertiary: #a0d1bb;
+  --on-tertiary: #033828;
+  --tertiary-container: #073b2b;
+  --on-tertiary-container: #ffffff;
+
+  --error: #ffb4ab;
+  --on-error: #690004;
+  --error-container: #93000a;
+  --on-error-container: #ffdad5;
+
+  --background: #121414;
+  --on-background: #e3e2e2;
+
+  --surface: #121414;
+  --surface-dim: #121414;
+  --surface-bright: #393939;
+  --surface-container-lowest: #0d0e0f;
+  --surface-container-low: #1b1c1c;
+  --surface-container: #1f2020;
+  --surface-container-high: #292a2a;
+  --surface-container-highest: #343535;
+
+  --on-surface: #e3e2e2;
+  --surface-variant: #434846;
+  --on-surface-variant: #c4c7c5;
+
+  --outline: #8e928f;
+  --outline-variant: #434846;
+
+  /* --inverse-surface: #e3e2e2; */
+  --inverse-on-surface: #303031;
+  --inverse-primary: #406654;
+
+  /* Common UI */
+  --border-color: var(--outline-variant);
+  --card-background: var(--surface-container);
+  --navbar-background: var(--surface);
+  --sidebar-background: var(--surface-container-low);
+
+  /* Dark shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--on-background); */
+  transition: var(--transition);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+::selection {
+  background-color: var(--secondary-container);
+  color: var(--on-secondary-container);
+}

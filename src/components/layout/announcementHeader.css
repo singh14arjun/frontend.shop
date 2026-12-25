@@ -1,0 +1,60 @@
+/* =========================================
+   PREMIUM CONTINUOUS ANNOUNCEMENT
+========================================= */
+
+.announcement-header {
+  width: 100%;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(253, 213, 137, 0.35);
+}
+
+.announcement-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: announcement-scroll 40s linear alternate-reverse infinite;
+}
+
+.announcement-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 28px;
+  padding-right: 28px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.announcement-star {
+  color: #fdd589;
+  font-size: 15px;
+}
+
+.announcement-group svg {
+  color: #fdd589;
+  font-size: 15px;
+}
+
+@keyframes announcement-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause entire announcement on hover */
+.announcement-header:hover .announcement-marquee {
+  animation-play-state: paused;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .announcement-marquee {
+    animation: none;
+  }
+}

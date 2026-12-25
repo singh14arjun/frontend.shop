@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* Premium Emerald & Gold Theme */
+
+@theme {
+  /* Fonts */
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --font-label: "Recursive", sans-serif;
+
+  /* Primary */
+  --color-primary: #002416;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #133a2a;
+  --color-on-primary-container: #ffffff;
+
+  /* Secondary */
+  --color-secondary: #775a1a;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fdd589;
+  --color-on-secondary-container: #261900;
+
+  /* Tertiary */
+  --color-tertiary: #002418;
+  --color-on-tertiary: #ffffff;
+
+  /* Background */
+  --color-background: #fbf9f9;
+  --color-on-background: #1b1c1c;
+
+  /* Surface */
+  --color-surface: #fbf9f9;
+  --color-surface-container: #efeded;
+  --color-surface-container-low: #f5f3f3;
+  --color-surface-variant: #e0e3e1;
+
+  /* Outlines */
+  --color-outline: #747876;
+  --color-outline-variant: #c4c7c5;
+
+  /* Inverse */
+  --color-inverse-surface: #303031;
+  --color-inverse-on-surface: #f2f0f0;
+  --color-inverse-primary: #a6d0b9;
+
+  /* Text */
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #434846;
+
+  /* Borders */
+  --color-outline: #747876;
+  --color-outline-variant: #c4c7c5;
+
+  /* Error */
+  --color-error: #ba1a1a;
+}
