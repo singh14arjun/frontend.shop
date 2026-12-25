@@ -11,7 +11,7 @@ export default function HomePage() {
       <HeroBanner />
 
       <CategoryGrid />
-      <ProductGrid />
+      {/* <ProductGrid /> */}
       <UniformBanner />
       <WhyToBuyUs />
       <FAQs />
