@@ -2,10 +2,8 @@ import { STORE_CONFIG } from "../../config/storeConfig";
 import { CATEGORIES } from "../../../public/data/categories";
 import { BsFacebook, BsInstagram, BsWhatsapp, BsYoutube } from "react-icons/bs";
 import { IoLocationOutline } from "react-icons/io5";
-import { Link, useNavigate } from "react-router-dom";
 
 export default function Footer() {
-  const navigate = useNavigate();
   return (
     <footer className="bg-inverse-surface  text-inverse-on-surface pt-14 pb-8 font-heading">
       <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -88,13 +86,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3 text-sm text-cream/75">
               <a
-                href="YOUR_GOOGLE_MAPS_URL"
+                href={STORE_CONFIG?.onMap}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2.5 hover:text-secondary transition-colors"
+                className="inline-flex items-center gap-1.5 transition-colors hover:text-secondary"
               >
                 <IoLocationOutline />
-                <span>{STORE_CONFIG?.address}</span>
+                <span>{STORE_CONFIG.address}</span>
               </a>
 
               <li className="flex items-center gap-2.5">
