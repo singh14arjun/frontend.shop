@@ -1,11 +1,14 @@
 import { STORE_CONFIG } from "../../config/storeConfig";
 import { CATEGORIES } from "../../../public/data/categories";
 import { BsFacebook, BsInstagram, BsWhatsapp, BsYoutube } from "react-icons/bs";
+import { IoLocationOutline } from "react-icons/io5";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function Footer() {
+  const navigate = useNavigate();
   return (
     <footer className="bg-inverse-surface  text-inverse-on-surface pt-14 pb-8 font-heading">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
           <div>
             <div className="flex items-center gap-2.5 mb-4">
@@ -46,7 +49,7 @@ export default function Footer() {
             </h4>
             <div>
               {CATEGORIES.map((category) => (
-                <div id={category?.id}>
+                <div id={category?.id} key={category?.id}>
                   <p className="text-sm font-label hover:text-secondary-container cursor-pointer">
                     {category?.label}
                   </p>
@@ -84,15 +87,19 @@ export default function Footer() {
               Visit Us
             </h4>
             <ul className="space-y-3 text-sm text-cream/75">
-              <li className="flex items-start gap-2.5">
-                <i className="fa-solid fa-location-dot text-gold-light mt-1"></i>
-                <span>
-                  Main Market Road, Near Gandhi Chowk, New Delhi, India
-                </span>
-              </li>
+              <a
+                href="YOUR_GOOGLE_MAPS_URL"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 hover:text-secondary transition-colors"
+              >
+                <IoLocationOutline />
+                <span>{STORE_CONFIG?.address}</span>
+              </a>
+
               <li className="flex items-center gap-2.5">
                 <i className="fa-solid fa-phone text-gold-light"></i>
-                <span>+91 98765 43210</span>
+                <span>+91 {STORE_CONFIG?.number}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <i className="fa-solid fa-envelope text-gold-light"></i>
@@ -103,7 +110,8 @@ export default function Footer() {
         </div>
 
         <div className=" bg-inverse pt-6 text-center text-xs text-cream/50">
-          &copy; 2026 Vastra Ghar Family Emporium. All rights reserved.
+          <span>{new Date().getFullYear()} </span>
+          {STORE_CONFIG?.name} | All rights reserved.
         </div>
       </div>
     </footer>

@@ -7,7 +7,7 @@ const AliceCarousel = AliceCarouselLib.default || AliceCarouselLib;
 
 export default function CategoryGrid() {
   const responsive = {
-    0: { items: 2 },
+    0: { items: 1 },
     480: { items: 2 },
     640: { items: 3 },
     768: { items: 4 },
@@ -33,7 +33,7 @@ export default function CategoryGrid() {
   ));
 
   return (
-    <div className="py-14 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="py-14 sm:py-16 max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center">
         <span className="text-xl font-heading text-secondary uppercase">
           Our Category

@@ -3,19 +3,19 @@ import { FaCheck } from "react-icons/fa";
 import { IoSchool } from "react-icons/io5";
 
 export default function UniformBanner() {
-  function openBulkInquiryModal() {
+  const openBulkInquiryModal = () => {
     const msg = encodeURIComponent(
       "Hello Rika Vastralya! I would like to inquire about bulk school uniform sets and unstitched uniform fabrics.",
     );
-    window.open(`https://wa.me/919876543210?text=${msg}`, "_blank");
-  }
+    window.open(`https://wa.me/918174811963?text=${msg}`, "_blank");
+  };
 
   return (
     <div
       id="school-uniforms"
-      className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-14"
+      className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 mb-14"
     >
-      <div className="bg-linear-to-r from-[#002416] via-[#218f61] to-[#022b1a] rounded-3xl overflow-hidden shadow-xl text-on-primary ">
+      <div className="bg-linear-to-br from-primary  to-[#056f1c] rounded-3xl overflow-hidden shadow-xl text-on-primary ">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center p-7 sm:p-10">
           <div className="md:col-span-8">
             <div
@@ -67,7 +67,7 @@ export default function UniformBanner() {
               Browse Uniforms
             </button>
             <button
-              onclick={openBulkInquiryModal()}
+              onClick={openBulkInquiryModal}
               className=" flex justify-center items-center gap-4 w-full bg-transparent hover:bg-secondary/50 border
                border-secondary-container text-secondary-container font-semibold py-3 px-6 rounded-full transition-all text-center"
             >

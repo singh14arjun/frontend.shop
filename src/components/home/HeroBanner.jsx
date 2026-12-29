@@ -7,14 +7,14 @@ import {
 
 export default function HeroBanner() {
   return (
-    <section className="relative bg-linear-to-br from-primary via-maroon to-[#056f1c] text-on-primary overflow-hidden">
+    <section className="relative bg-linear-to-br from-primary  to-[#056f1c] text-on-primary overflow-hidden">
       <div
         className="absolute inset-0 opacity-25 bg-[radial-gradient(#E6C677_1px,transparent_1px)] bg-size-[24px_24px]
         "
         // style="background-image: radial-gradient(#E6C677 1px, transparent 1px); background-size: 24px 24px;"
       ></div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 bg-secondary/50 border border-secondary-container text-on-primary font-label px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">

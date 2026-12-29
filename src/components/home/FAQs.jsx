@@ -7,13 +7,16 @@ import { IoCall, IoCallOutline } from "react-icons/io5";
 
 export default function FAQs() {
   return (
-    <section id="faqs" className="py-section-lg px-10 max-w-7xl mx-auto">
+    <section
+      id="faqs"
+      className="bg-on-surface/5 max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 "
+    >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <div className="lg:col-span-5 flex flex-col gap-4">
-          <span className="font-label  text-secondary uppercase tracking-wider">
+        <div className="lg:col-span-6 flex flex-col gap-4">
+          <span className="font-label font-semibold text-secondary uppercase tracking-wider">
             Help & Guidance
           </span>
-          <p className=" font-heading text-2xl font-semibold text-balance">
+          <p className=" font-heading text-3xl font-semibold text-balance tracking-wide">
             Frequently Asked Questions
           </p>
           <p
@@ -23,7 +26,7 @@ export default function FAQs() {
             Everything you need to know about sizing across kids and school
             uniforms, saree authenticity, winter fabric care, and exchanges.
           </p>
-          <div className="rounded-md bg-secondary/10 border  p-4 flex justify-center  flex-col gap-1">
+          <div className="rounded-md w-fit bg-on-primary border border-secondary p-4 flex justify-center  flex-col gap-1">
             <div className="flex items-center gap-2">
               <IoCallOutline
                 className=" bg-primary p-1 rounded text-on-primary"
@@ -39,27 +42,27 @@ export default function FAQs() {
           </div>
         </div>
 
-        <div className="lg:col-span-7">
+        <div className="lg:col-span-6">
           <Accordion.Root type="multiple" className="flex flex-col gap-3">
             {FAQ_DATA.map((faq) => (
               <Accordion.Item
                 key={faq?.id}
                 value={faq?.id}
-                className="overflow-hidden rounded-md border border-[#E6C677]/40 bg-white"
+                className="overflow-hidden rounded-md border border-secondary bg-on-primary"
               >
                 <Accordion.Header>
-                  <Accordion.Trigger className="group flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-medium text-[#133A2A] hover:bg-[#fbf9f4]">
+                  <Accordion.Trigger className="group flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-medium hover:text-on-primary hover:bg-primary">
                     {faq.question}
 
                     <ChevronDown
                       size={20}
-                      className="shrink-0 text-[#A47A2C] transition-transform duration-300 group-data-[state=open]:rotate-180"
+                      className="shrink-0  hover:text-on-primary transition-transform duration-300 group-data-[state=open]:rotate-180"
                     />
                   </Accordion.Trigger>
                 </Accordion.Header>
 
                 <Accordion.Content className="overflow-hidden text-sm leading-7 text-gray-600 data-[state=open]:animate-accordion-down data-[state=closed]:animate-accordion-up">
-                  <div className="border-t border-[#E6C677]/20 px-5 py-4">
+                  <div className="font-label px-5 py-4 bg-secondary text-on-secondary">
                     {faq.answer}
                   </div>
                 </Accordion.Content>

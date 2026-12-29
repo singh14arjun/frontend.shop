@@ -6,7 +6,7 @@ export default function CategoryImage({ category }) {
   return (
     <div
       className="relative aspect-square shrink-0 w-full overflow-hidden rounded-t-xl
-      bg-gradient-to-br from-[#002416] via-[#174832] to-[#002416] p-2"
+      bg-linear-to-br from-primary  to-[#056f1c] p-2"
     >
       {!imageError ? (
         <img

@@ -2,7 +2,7 @@ import { WHYTOBUYUS } from "../../../public/data/whyToBuyUs";
 
 export default function WhyToBuyUs() {
   return (
-    <section className="py-12 px-4 md:px-10">
+    <section className="py-14 sm:py-16 max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center mb-10">
         <h2 className="text-3xl font-heading font-bold text-primary">
           Why Shop With Us?
